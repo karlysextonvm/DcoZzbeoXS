@@ -1,0 +1,9 @@
+import random
+
+def generate_random_list():
+    random_list = []
+    for _ in range(random.randint(10,20)):
+        random_list.append(random.randint(1,100))
+    return random_list
+
+print(generate_random_list())
